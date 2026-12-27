@@ -3,13 +3,18 @@
 ---
 
 ## :bulb: About me
-I'm a passionate developer with a love for clean code, open source, and continuous learning.  
-Always curious about how things work and eager to build tools that solve real problems.
+I'm a Computer Science student from Italy who learns by building.
+I work on all kinds of projects: chips, PCBs, firmware, web and desktop apps, and video games.  
+Almost everything I make is open source, so feel free to look inside, break it, or improve it.
 
-- :telescope: Currently working on: [UHBadge](https://github.com/gianluca-rainis/UHBadge), [ASILUC](https://github.com/gianluca-rainis/ASILUC), [Z80DevBoard](https://github.com/gianluca-rainis/Z80DevBoard).
-- :seedling: Learning more about: Verilog, Hardware Design with RP2350.
-- :hammer_and_wrench: Favourite programming languages: JavaScript, C
-- :sparkles: Ask me about: Web development, Low level programming, Hardware Design
+## :rocket: What I'm building
+- **[UHBadge](https://github.com/gianluca-rainis/UHBadge)**: the Universal Hacker Badge, an open source hardware badge
+- **[ASILUC](https://github.com/gianluca-rainis/ASILUC)**: an ASIC that works as an ALU, written in Verilog
+- **[Z80DevBoard](https://github.com/gianluca-rainis/Z80DevBoard)**: a development board for the Z80 microprocessor, powered by an RP2040
+
+:seedling: Currently learning: Verilog, Hardware Design with RP2350.  
+:hammer_and_wrench: Favourite programming languages: JavaScript, C  
+:speech_balloon: Ask me about: hardware design, low-level programming, web development
 
 ## :toolbox: Development languages
 ![Development Languages](https://skillicons.dev/icons?i=python,java,c,cpp,cs,html,css,js,php,mysql,md)
